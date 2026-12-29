@@ -49,7 +49,7 @@ public sealed class MessageSubscription : IDisposable
     {
         get
         {
-            if (_targetHandler != null) { return _targetHandler.Target; }
+            if (_targetHandler?.Target != null) { return _targetHandler.Target; }
 
             var weakTarget = _weakTargetObject?.Target;
             if (weakTarget != null) { return weakTarget; }

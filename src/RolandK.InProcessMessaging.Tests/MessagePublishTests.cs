@@ -16,7 +16,7 @@ public class MessagePublishTests
         messenger.Publish(new DummyMessage());
 
         await Task.WhenAny(
-            Task.Delay(5000),
+            Task.Delay(5000, TestContext.Current.CancellationToken),
             messageWaitTask);
         
         // Assert
@@ -37,7 +37,7 @@ public class MessagePublishTests
         messenger.Publish<DummyMessage>();
 
         await Task.WhenAny(
-            Task.Delay(5000),
+            Task.Delay(5000, TestContext.Current.CancellationToken),
             messageWaitTask);
         
         // Assert
@@ -58,7 +58,7 @@ public class MessagePublishTests
         messenger.BeginPublish(new DummyMessage());
 
         await Task.WhenAny(
-            Task.Delay(5000),
+            Task.Delay(5000, TestContext.Current.CancellationToken),
             messageWaitTask);
         
         // Assert
@@ -79,7 +79,7 @@ public class MessagePublishTests
         messenger.BeginPublish<DummyMessage>();
 
         await Task.WhenAny(
-            Task.Delay(5000),
+            Task.Delay(5000, TestContext.Current.CancellationToken),
             messageWaitTask);
         
         // Assert
