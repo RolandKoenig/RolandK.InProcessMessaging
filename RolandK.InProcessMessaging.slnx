@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/RolandK.InProcessMessaging.Tests/RolandK.InProcessMessaging.Tests.csproj" />
+  <Project Path="src/RolandK.InProcessMessaging/RolandK.InProcessMessaging.csproj" />
+</Solution>

@@ -1,5 +1,5 @@
 # Cleanup solution
-dotnet clean "../RolandK.InProcessMessaging.sln"
+dotnet clean "../RolandK.InProcessMessaging.slnx"
 
 # Delete all bin and obj directories
 $directories = Get-ChildItem "../src/" -include bin,obj -Recurse
